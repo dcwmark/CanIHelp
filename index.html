@@ -721,8 +721,6 @@ Error message and password prompt
 
 <li>css</li>
 
-<li>curl</li>
-
 <li>Deap Learning Course</li>
 
 <li>debian</li>
@@ -1317,6 +1315,12 @@ Error message and password prompt
 
 <li>linux</li>
 
+<li>linux -- curl</li>
+
+<li>linux -- mktemp</li>
+
+<li>linux -- readlink</li>
+
 <li>linux cmds</li>
 
 <li>linux mail server</li>
@@ -1402,8 +1406,6 @@ Error message and password prompt
 <li>Message from Service Worker.png</li>
 
 <li>Microservices, Dockers, and Kubernetes</li>
-
-<li>mktemp</li>
 
 <li>mLab</li>
 
@@ -1710,8 +1712,6 @@ Error message and password prompt
 <li>react, webpack, babel 7 setup (2020)</li>
 
 <li>react.js</li>
-
-<li>readlink</li>
 
 <li>real numbers</li>
 
@@ -11650,7 +11650,7 @@ background-color:$(backgroundColor)$;
 <div created="20200530045343326" modified="20241221031118957" title="$:/state/showeditpreview">
 <pre>yes</pre>
 </div>
-<div created="20200530032224532" modified="20260315033304770" title="$:/state/sidebar">
+<div created="20200530032224532" modified="20261214163626661" title="$:/state/sidebar">
 <pre>yes</pre>
 </div>
 <div created="20200713002736797" modified="20201110142556427" title="$:/state/tab-1163638994">
@@ -11764,7 +11764,7 @@ background-color:$(backgroundColor)$;
 <div created="20260314200404300" modified="20260314200409245" title="$:/state/toc/ToC-LaTeX--2129731618">
 <pre>close</pre>
 </div>
-<div created="20201120061507941" modified="20260314214653669" title="$:/state/toc/ToC-linux--2129731618">
+<div created="20201120061507941" modified="20261214163900834" title="$:/state/toc/ToC-linux--2129731618">
 <pre>close</pre>
 </div>
 <div created="20250102155754748" modified="20250102155754748" title="$:/state/toc/ToC-mongo db--2129731618">
@@ -11983,7 +11983,7 @@ background-color:$(backgroundColor)$;
 <div created="20210808202647450" modified="20251218162929250" title="$:/state/toc/ToC/linux-kali--2129731618">
 <pre>close</pre>
 </div>
-<div created="20251231134330709" modified="20260314173429595" title="$:/state/toc/ToC/linux-linux cmds--2129731618">
+<div created="20251231134330709" modified="20261214163859315" title="$:/state/toc/ToC/linux-linux cmds--2129731618">
 <pre>close</pre>
 </div>
 <div created="20260314170950969" modified="20260314214652568" title="$:/state/toc/ToC/linux-linux system fixes--2129731618">
@@ -12049,7 +12049,7 @@ background-color:$(backgroundColor)$;
 <div bag="default" revision="1" title="$:/status/UserName">
 <pre></pre>
 </div>
-<div created="20260314223919666" list="" modified="20260315034755426" title="$:/StoryList">
+<div created="20261214163143337" list="" modified="20261214163837103" title="$:/StoryList">
 <pre></pre>
 </div>
 <div created="20200530033419248" modified="20240622161827695" title="$:/temp/advancedsearch">
@@ -12100,11 +12100,11 @@ background-color:$(backgroundColor)$;
         },
         &quot;$:/info/browser/screen/width&quot;: {
             &quot;title&quot;: &quot;$:/info/browser/screen/width&quot;,
-            &quot;text&quot;: &quot;3440&quot;
+            &quot;text&quot;: &quot;1920&quot;
         },
         &quot;$:/info/browser/screen/height&quot;: {
             &quot;title&quot;: &quot;$:/info/browser/screen/height&quot;,
-            &quot;text&quot;: &quot;1440&quot;
+            &quot;text&quot;: &quot;1080&quot;
         },
         &quot;$:/info/browser/language&quot;: {
             &quot;title&quot;: &quot;$:/info/browser/language&quot;,
@@ -12113,10 +12113,10 @@ background-color:$(backgroundColor)$;
     }
 }</pre>
 </div>
-<div created="20200530045224528" modified="20260315034719315" title="$:/temp/NewTagName">
+<div created="20200530045224528" modified="20261214163418591" title="$:/temp/NewTagName">
 <pre></pre>
 </div>
-<div created="20200530033316121" modified="20260315031711489" title="$:/temp/search">
+<div created="20200530033316121" modified="20261214155255252" title="$:/temp/search">
 <pre></pre>
 </div>
 <div author="JeremyRuston" core-version="&gt;=5.0.0" dependents="$:/themes/tiddlywiki/vanilla" description="Emphasises individual tiddlers" name="Snow White" plugin-priority="0" plugin-type="theme" title="$:/themes/tiddlywiki/snowwhite" type="application/json" version="5.1.22">
@@ -19308,33 +19308,6 @@ https://codepen.io/stananick/pen/pgYeve
 * Top Line
   Bottom Line
 ```
-</pre>
-</div>
-<div created="20240815133729615" modified="20251024130500290" tags="networking [[linux cmds]]" title="curl">
-<pre>[[ToC]]
-
-[[linux]]
-
-[[networking]]
-
-[[linux cmds]]
-
-;curl
-:options:
-::-H
-::*header
-::*sample
-::*:`curl -H &quot;Content-Type: application/json&quot;`
-:::-d
-::::passing data
-::::when passing with POST, data are passed in `request body` 
-::-X
-::*protocol
-::*GET / PUT / POST / DELETE
-:putting it together; sample:
-:`curl -H &quot;Content-Type: application/json&quot; -X POST -d '{&quot;key&quot;:&quot;value&quot;&quot; ... }' https://www.somesite.com/cust/01234 &amp;&amp; curl -X GET https://www.somesite.com/cust/balance`
-
-
 </pre>
 </div>
 <div created="20210516180256580" modified="20230720183152826" tags="[[deep learning]]" title="Deap Learning Course">
@@ -36000,6 +35973,100 @@ __[[Open Source Intelligence|osint]]__
 
 </pre>
 </div>
+<div created="20240815133729615" modified="20261214163525989" tags="networking [[linux cmds]]" title="linux -- curl">
+<pre>[[ToC]]
+
+[[linux]]
+
+[[networking]]
+
+[[linux cmds]]
+
+;curl
+:options:
+::-H
+::*header
+::*sample
+::*:`curl -H &quot;Content-Type: application/json&quot;`
+:::-d
+::::passing data
+::::when passing with POST, data are passed in `request body` 
+::-X
+::*protocol
+::*GET / PUT / POST / DELETE
+:putting it together; sample:
+:`curl -H &quot;Content-Type: application/json&quot; -X POST -d '{&quot;key&quot;:&quot;value&quot;&quot; ... }' https://www.somesite.com/cust/01234 &amp;&amp; curl -X GET https://www.somesite.com/cust/balance`
+
+
+</pre>
+</div>
+<div created="20230208051433664" modified="20261214163609969" tags="[[linux cmds]]" title="linux -- mktemp">
+<pre>[[ToC]]
+
+[[linux]]
+
+[[linux cmds]]
+
+`mktemp` – make temporary file name (unique)
+
+SYNOPSIS
+
+mktemp [-d ] [-q ] [-u ] template
+
+
+;-d
+:Make a directory instead of a file.
+;-q
+:Fail silently if an error occurs. This is useful if a script does not want error output to go to standard error.
+;-u
+:Operate in “unsafe” mode. The temp file will be unlinked before mktemp exits. Use of this option is not encouraged.
+;-p
+:Specify a directory prefix to temporary file
+
+Sample usage:
+
+```zsh
+$ mktemp
+/tmp/tmp.yTfJX35144
+
+```
+
+
+```zsh
+src=$(mktemp -d) &amp;&amp; cd $src
+```
+
+</pre>
+</div>
+<div created="20251024130511868" modified="20261214163648447" tags="[[linux cmds]]" title="linux -- readlink">
+<pre>[[ToC]]
+
+[[linux]]
+
+[[linux cmds]]
+
+`readlink` - Print value of a symbolic link or canonical file name
+
+* The `readlink` command in Linux is a utility used to display the target of a symbolic link or to canonicalize a file path.
+* It resolves the actual path that a symbolic link points to, which is particularly useful for understanding complex directory structures or troubleshooting broken links.
+* When executed with a symbolic link as an argument, it prints the path to which the link points.
+* The command can also be used to obtain the absolute path of a file or directory, especially when combined with the `-f` option, which follows every symbolic link in the path recursively to resolve the final target.
+
+Usage: readlink [OPTION]... FILE...
+
+
+Example:
+
+➜ ~ &gt; `which java`
+
+&gt; `/usr/bin/java`
+
+➜  ~ &gt; `readlink -f $(which java)`
+
+&gt; `/usr/lib/jvm/java-23-openjdk-amd64/bin/java`
+
+</pre>
+</div>
 <div created="20251024130221105" modified="20251231135032148" tags="linux" title="linux cmds">
 <pre>[[ToC]]
 
@@ -37508,44 +37575,6 @@ https://www.youtube.com/watch?v=1xo-0gCVhTU
 **Usually a load balancer
 *Deployment
 **Defines desired state - kubernetes handles the rest</pre>
-</div>
-<div created="20230208051433664" modified="20251024130502835" tags="[[linux cmds]]" title="mktemp">
-<pre>[[ToC]]
-
-[[linux]]
-
-[[linux cmds]]
-
-`mktemp` – make temporary file name (unique)
-
-SYNOPSIS
-
-mktemp [-d ] [-q ] [-u ] template
-
-
-;-d
-:Make a directory instead of a file.
-;-q
-:Fail silently if an error occurs. This is useful if a script does not want error output to go to standard error.
-;-u
-:Operate in “unsafe” mode. The temp file will be unlinked before mktemp exits. Use of this option is not encouraged.
-;-p
-:Specify a directory prefix to temporary file
-
-Sample usage:
-
-```zsh
-$ mktemp
-/tmp/tmp.yTfJX35144
-
-```
-
-
-```zsh
-src=$(mktemp -d) &amp;&amp; cd $src
-```
-
-</pre>
 </div>
 <div created="20190307034938944" modified="20250102160228558" tags="mongoDb" title="mLab">
 <pre>[[ToC]]
@@ -45628,7 +45657,7 @@ By using this approach, you can invoke a function defined in the parent componen
 &gt;&gt; [[Standard Render Behavior|https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/#standard-render-behavior]]
 &gt;&gt; [[Rules of React Rendering|https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/#rules-of-react-rendering]]</pre>
 </div>
-<div created="20180530022142366" modified="20181216050700263" tags="react.js" title="react rout redux">
+<div created="20180530022142366" modified="20261214155252287" tags="react.js" title="react rout redux">
 <pre>[[ToC]]
 
 [[react.js]]
@@ -45639,15 +45668,6 @@ By using this approach, you can invoke a function defined in the parent componen
 
 [[http://react-rout-redux.surge.sh/]]
 
-References:
-
-&lt;&lt;&lt;
-https://hashnode.com/post/simple-react-redux-app-civ45zywh03qdgc5327399ly0
-
-https://www.valentinog.com/blog/react-redux-tutorial-beginners/
-
-https://lorenstewart.me/2016/11/27/a-practical-guide-to-redux/
-&lt;&lt;&lt;
 
 # npx create-react-app react-rout-redux
 # cd react-rout-redux/
@@ -46621,35 +46641,6 @@ In order to support SPA, ``react`` provide //react routing//.
 &lt;p&gt;
 `react-html-attrs` allows use  of `class` in jsx instead of having to use `classname`.
 &lt;/p&gt;
-</pre>
-</div>
-<div created="20251024130511868" modified="20251024131320899" tags="[[linux cmds]]" title="readlink">
-<pre>[[ToC]]
-
-[[linux]]
-
-[[linux cmds]]
-
-`readlink` - Print value of a symbolic link or canonical file name
-
-* The `readlink` command in Linux is a utility used to display the target of a symbolic link or to canonicalize a file path.
-* It resolves the actual path that a symbolic link points to, which is particularly useful for understanding complex directory structures or troubleshooting broken links.
-* When executed with a symbolic link as an argument, it prints the path to which the link points.
-* The command can also be used to obtain the absolute path of a file or directory, especially when combined with the `-f` option, which follows every symbolic link in the path recursively to resolve the final target.
-
-Usage: readlink [OPTION]... FILE...
-
-
-Example:
-
-➜ ~ &gt; `which java`
-
-&gt; `/usr/bin/java`
-
-➜  ~ &gt; `readlink -f $(which java)`
-
-&gt; `/usr/lib/jvm/java-23-openjdk-amd64/bin/java`
-
 </pre>
 </div>
 <div created="20210531153828154" modified="20221008173912011" tags="numbers" title="real numbers">
